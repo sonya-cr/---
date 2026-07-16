@@ -1,0 +1,98 @@
+import { View, Text, StyleSheet, TouchableOpacity } from "react-native";
+
+export default function HomeScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>🎮 Академия Вожатых</Text>
+
+      <View style={styles.card}>
+        <Text style={styles.level}>LEVEL 1</Text>
+        <Text style={styles.xp}>0 XP</Text>
+
+        <View style={styles.bar}>
+          <View style={styles.fill} />
+        </View>
+
+        <Text style={styles.text}>
+          Выполняй миссии и повышай уровень!
+        </Text>
+      </View>
+
+      <TouchableOpacity style={styles.button}>
+        <Text style={styles.buttonText}>
+          ⚔️ Открыть миссии
+        </Text>
+      </TouchableOpacity>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#0F172A",
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 20,
+  },
+
+  title: {
+    fontSize: 32,
+    fontWeight: "bold",
+    color: "#ffffff",
+    marginBottom: 30,
+  },
+
+  card: {
+    width: "100%",
+    backgroundColor: "#1E293B",
+    borderRadius: 20,
+    padding: 25,
+    marginBottom: 20,
+  },
+
+  level: {
+    fontSize: 28,
+    color: "#F97316",
+    fontWeight: "bold",
+  },
+
+  xp: {
+    fontSize: 20,
+    color: "#ffffff",
+    marginTop: 8,
+  },
+
+  bar: {
+    height: 12,
+    backgroundColor: "#334155",
+    borderRadius: 10,
+    marginTop: 20,
+  },
+
+  fill: {
+    width: "25%",
+    height: 12,
+    backgroundColor: "#3B82F6",
+    borderRadius: 10,
+  },
+
+  text: {
+    color: "#CBD5E1",
+    marginTop: 20,
+    fontSize: 16,
+  },
+
+  button: {
+    backgroundColor: "#F97316",
+    paddingHorizontal: 30,
+    paddingVertical: 15,
+    borderRadius: 15,
+  },
+
+  buttonText: {
+    color: "#fff",
+    fontWeight: "bold",
+    fontSize: 18,
+  },
+});
